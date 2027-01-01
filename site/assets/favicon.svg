@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>The Void Guides</title>
+  <rect width="64" height="64" rx="14" fill="#0b1115"/>
+  <circle cx="32" cy="32" r="22" fill="#14242a" stroke="#8ce2c5" stroke-width="3"/>
+  <path d="M19 19 32 45 45 19" fill="none" stroke="#f4b860" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <circle cx="32" cy="32" r="6" fill="#0b1115"/>
+</svg>
