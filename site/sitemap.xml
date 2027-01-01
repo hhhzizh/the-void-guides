@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost:8000/TheVoid/site/</loc></url>
+  <url><loc>http://localhost:8000/TheVoid/site/guides/</loc></url>
+  <url><loc>http://localhost:8000/TheVoid/site/guides/demo-guide/</loc></url>
+  <url><loc>http://localhost:8000/TheVoid/site/guides/ammo-church-resources/</loc></url>
+  <url><loc>http://localhost:8000/TheVoid/site/guides/movement-arena-survival/</loc></url>
+  <url><loc>http://localhost:8000/TheVoid/site/guides/enemy-waves/</loc></url>
+  <url><loc>http://localhost:8000/TheVoid/site/guides/settings-resolution/</loc></url>
+  <url><loc>http://localhost:8000/TheVoid/site/guides/absolution/</loc></url>
+  <url><loc>http://localhost:8000/TheVoid/site/about/</loc></url>
+</urlset>
